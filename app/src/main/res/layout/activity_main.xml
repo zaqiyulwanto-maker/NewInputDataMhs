@@ -1,0 +1,27 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tugas Input Data Mahasiswa"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+
+    <Button android:id="@+id/btnLinear" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Linear Layout" />
+    <Button android:id="@+id/btnRelative" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Relative Layout" />
+    <Button android:id="@+id/btnConstraint" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3. Constraint Layout" />
+    <Button android:id="@+id/btnGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="4. Grid Layout" />
+    <Button android:id="@+id/btnFrame" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="5. Frame Layout" />
+    <Button android:id="@+id/btnScroll" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="6. Scroll View" />
+    <Button android:id="@+id/btnTable" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="7. Table Layout" />
+
+</LinearLayout>
